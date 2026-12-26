@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3483-unique-3-digit-even-numbers](https://github.com/namantiwari26/LeetCode/tree/master/3483-unique-3-digit-even-numbers) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/namantiwari26/LeetCode/tree/master/3501-maximize-active-section-with-trade-ii) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/namantiwari26/LeetCode/tree/master/3718-smallest-missing-multiple-of-k) |
+| [3842-toggle-light-bulbs](https://github.com/namantiwari26/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2094-finding-3-digit-even-numbers](https://github.com/namantiwari26/LeetCode/tree/master/2094-finding-3-digit-even-numbers) |
 | [3483-unique-3-digit-even-numbers](https://github.com/namantiwari26/LeetCode/tree/master/3483-unique-3-digit-even-numbers) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/namantiwari26/LeetCode/tree/master/3718-smallest-missing-multiple-of-k) |
+| [3842-toggle-light-bulbs](https://github.com/namantiwari26/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
 | ------- |
@@ -116,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/namantiwari26/LeetCode/tree/master/0455-assign-cookies) |
 | [2094-finding-3-digit-even-numbers](https://github.com/namantiwari26/LeetCode/tree/master/2094-finding-3-digit-even-numbers) |
 | [3024-type-of-triangle](https://github.com/namantiwari26/LeetCode/tree/master/3024-type-of-triangle) |
+| [3842-toggle-light-bulbs](https://github.com/namantiwari26/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Database
 |  |
 | ------- |
@@ -205,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0258-add-digits](https://github.com/namantiwari26/LeetCode/tree/master/0258-add-digits) |
 | [3813-vowel-consonant-score](https://github.com/namantiwari26/LeetCode/tree/master/3813-vowel-consonant-score) |
+| [3842-toggle-light-bulbs](https://github.com/namantiwari26/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Bracket Sequences
 |  |
 | ------- |
